@@ -1,4 +1,4 @@
-name: Follow the releases of Nesos
+name: Follow the releases
 
 on:
   schedule:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Point the cask to the latest release
+      - name: Point each file to the latest release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -26,6 +26,6 @@ jobs:
           if git diff --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: follow the latest release of Nesos"
+          git commit -am "chore: follow the latest releases"
           gh auth setup-git
           git push
