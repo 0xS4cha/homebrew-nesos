@@ -1,6 +1,6 @@
 cask "nesos" do
-  version "0.21.0"
-  sha256 "4808739b04e935d9359f51791fe4be91f1cd02bfd77adce0fa8b6199f46cab08"
+  version "0.22.0"
+  sha256 "25abd30c25344cc4ce45b05788fcb977b9c9c2ef8aca5d7ff6693b10373451db"
 
   url "https://github.com/0xS4cha/nesos/releases/download/v#{version}/Nesos-#{version}.dmg"
   name "Nesos"
@@ -26,9 +26,4 @@ cask "nesos" do
     "~/Library/HTTPStorages/app.nesos",
     "~/Library/Preferences/app.nesos.plist",
   ]
-
-  caveats <<~EOS
-    Apple has not notarized Nesos yet, so macOS stops its first launch.
-    Click Done, then open System Settings > Privacy & Security and click Open Anyway.
-  EOS
 end
