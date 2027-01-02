@@ -1,6 +1,6 @@
 cask "nesos" do
-  version "0.22.0"
-  sha256 "25abd30c25344cc4ce45b05788fcb977b9c9c2ef8aca5d7ff6693b10373451db"
+  version "0.22.1"
+  sha256 "3d06a11eafe8bf6ec3d0e6f5c1d987fcab7da0483451b95efdd7f0b94ab789d7"
 
   url "https://github.com/0xS4cha/nesos/releases/download/v#{version}/Nesos-#{version}.dmg"
   name "Nesos"
